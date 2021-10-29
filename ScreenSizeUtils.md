@@ -12,14 +12,65 @@
 
 | Returns | Method |
 | :-----: | :----- |
-|  Int   | fun getScreenHeight(context: Context) <br> 读取 `DisplayMetrics` 的 `heightPixels` 参数                                            |
+|  Int   | fun getScreenHeight(context: Context)     |
 |  Int   | fun getScreenRealHeight(context: Context) |
 
 
-### 公共方法
+### 公有方法
 
 | Returns | Method |
 | :-----: | :----- |
-| Boolean | fun isAllScreenDevice(context: Context) <br> 在屏判断你的设备是否是全面屏 |
-|  Int   | fun getMobileScreenWidth(context: Context) <br> 返回设备的屏幕宽度，单位是 `pixels` |
-|  Unit | fun getMobileScreenHeight(context: Context) <br> 返回设备的屏幕高度，单位是 `pixels` |
+| Boolean | fun isAllScreenDevice(context: Context) |
+| Int | fun getMobileScreenWidth(context: Context) |
+| Int | fun getMobileScreenHeight(context: Context) |
+
+## 公有方法
+
+### isAllScreenDevice
+
+```kotlin
+fun isAllScreenDevice(context: Context): Boolean
+```
+
+判断你的设备是否是全面屏
+
+#### 参数
+
+`context:Context`  函数所在的上下文
+
+#### 返回值
+
+`Boolean`  如果是全面屏返回 `true` ,否则返回 `false`
+
+### getMobileScreenWidth
+
+```kotlin
+fun getMobileScreenWidth(context: Context):Int
+```
+
+返回设备的屏幕宽度
+
+#### 参数
+
+`context:Context`  函数所在的上下文
+
+#### 返回值
+
+`Int`  返回屏幕的宽度，单位是 `pixels` ,返回 `0` 代表获取失败
+
+### getMobileScreenHeight
+
+```kotlin
+fun getMobileScreenHeight(context: Context):Int
+```
+
+返回设备的屏幕高度
+
+#### 参数
+
+`context:Context`
+函数所在的上下文
+
+#### 返回值
+
+`Int`  返回屏幕的高度，单位是 `pixels` ,返回 `0` 代表获取失败
