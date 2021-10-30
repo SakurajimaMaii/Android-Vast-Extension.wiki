@@ -21,10 +21,12 @@
 
 | Returns | Method |
 | :-----: | :----- |
-| Boolean | fun isAllScreenDeviceApi30Above(context: Context) <br>Api 30 以上推荐使用 |
+| Boolean | fun isAllScreenDeviceApi31(context: Context) <br>Api 31 推荐使用 |
+| Boolean | fun isAllScreenDeviceApi30(context: Context) <br>Api 30 推荐使用 |
 | Boolean | fun isAllScreenDeviceApi30Down(context: Context) <br>Api 30 以下推荐使用 |
 | Int | fun getMobileScreenWidth(context: Context) |
-| Int | fun getMobileScreenHeightApi30Above(context: Context) <br>Api 30 以上推荐使用 |
+| Int | fun getMobileScreenHeightApi31(context: Context) <br>Api 31 推荐使用 |
+| Int | fun getMobileScreenHeightApi30(context: Context) <br>Api 30 推荐使用 |
 | Int | fun getMobileScreenHeightApi30Down(context: Context) <br>Api 30 以下推荐使用 |
 
 ## 公有方法
