@@ -1,1 +1,1 @@
-Anything unclear or inaccurate? Please let us know at guihy2019@gmail.com
+If something perplexes you? Please let us know at guihy2019@gmail.com
