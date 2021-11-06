@@ -1,4 +1,4 @@
-用来打印日志
+安卓日志工具类，以避免出现日志打印不全的状况
 
 ## 概括
 
@@ -6,14 +6,24 @@
 
 | Param Name | Param Class |
 | :-----: | :-----: |
-| logEnabled | Boolean |
 | logContent | LogContent? |
+| defaultByteLength | Int |
+| defaultMaxPrintTimes | Int |
+
+### 公有属性
+
+| Param Name | Param Class |
+| :-----: | :-----: |
+| logEnabled | Boolean |
+| maxPrintTimes | Int |
 
 ### 私有方法
 
 | Returns | Method |
 | :-----: | :----- |
 | Unit | fun logPrint(priority: Int,@Nullable key: String?,@Nullable content: String?,@Nullable clz: Class<*>?) |
+| Unit | fun print(priority: Int, tag: String, content: String) |
+| String? | fun cutStr(bytes: ByteArray?) |
 
 
 ### 公有方法
@@ -30,13 +40,59 @@
 
 ## 私有属性
 
+### logContent
+
+用来自定义输出内容格式，设置方法见 `setLogContentFormat`
+
+### defaultByteLength
+
+一次打印的最大字节数。
+
+### defaultMaxPrintTimes
+
+默认最大打印重复次数
+
+## 公有属性
+
 ### logEnabled
 
 `true` 表示打印日志， `false` 表示不打印日志
 
-### logContent
+### maxPrintTimes
 
-用来自定义输出内容格式，设置方法见 `setLogContentFormat`
+最大打印重复次数
+
+## 私有方法
+
+### print
+
+```kotlin
+/**
+* Print the log(In order to solve the length limit)
+*
+* @param priority The priority/type of this log message
+* @param tag Used to identify the source of a log message.It usually identifies
+*            the class or activity where the log call occurs.
+* @param content The message you would like logged.
+*/
+fun print(priority: Int, tag: String, content: String)
+```
+
+打印日志（为了解决长度限制）
+
+### cutStr
+
+```kotlin
+/**
+* Truncate the byte array as a string according to [defaultByteLength].
+*
+* @param bytes byte array
+* @return The string obtained by [defaultByteLength]
+*/
+fun cutStr(bytes: ByteArray?): String?
+```
+
+根据 **defaultByteLength** 将字节数组截断为字符串。
 
 ## 公有方法
 
