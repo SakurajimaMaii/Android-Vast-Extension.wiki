@@ -1,9 +1,9 @@
-# BaseGcodeBindingAdapter使用
+# BaseVastBindingAdapter使用
 
-## 1. 首先让对象继承 `BaseGcodeItem` 接口，并将布局id作为 `getItemBindViewType` 的返回值，例如
+## 1. 首先让对象继承 `BaseVastItem` 接口，并将布局id作为 `getItemBindViewType` 的返回值，例如
 
 ```kotlin
-data class Person(val firstName:String,val lastName: String):BaseGcodeItem{
+data class Person(val firstName:String,val lastName: String):BaseVastItem{
     override fun getItemViewType(): Int {
         //nothing to do
     }
@@ -22,7 +22,7 @@ data class Person(val firstName:String,val lastName: String):BaseGcodeItem{
     <data>
         <variable
             name="item"
-            type="com.gcode.gutilssampledemo.Person" />
+            type="com.gcode.vastutils.Person" />
     </data>
     <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
         android:orientation="vertical" android:layout_width="match_parent"
@@ -42,7 +42,7 @@ data class Person(val firstName:String,val lastName: String):BaseGcodeItem{
 ## 3. 设置 `VariableId` ，例如:
 
 ```kotlin
-inner class TestBaseBindingAdapter(items: MutableList<BaseItem>) :BaseUtilBindingAdapter(items){
+class TestBaseBindingAdapter(items: MutableList<BaseItem>) :BaseVastBindingAdapter(items){
         override fun setVariableId(): Int {
             return BR.item
         }
