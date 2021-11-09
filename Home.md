@@ -1,28 +1,21 @@
-欢迎使用ToolsForAndroid
+欢迎使用VastUtils
 
-## 版本
+## 添加依赖
 
-| 最后更新时间 | 稳定版本 | 下一个版本 | 测试版 |
-| :----------: | :------: | :--------: | :----: |
-|  2021/10/28  |  2.6.0   |   2.7.0    |        |
-
-## 声明依赖项
-
-在项目根目录下的 `build.gradle` 添加
+### VastNetStateLayout
 
 ```gradle
-allprojects {
-  repositories {
-    ...
-    maven { url 'https://jitpack.io' }
-  }
-}
+implementation 'io.github.sakurajimamaii:VastNetStateLayout:0.0.1'
 ```
 
-添加依赖
+### VastTools
 
 ```gradle
-dependencies {
-  implementation 'com.github.SakurajimaMaii:ToolsForAndroid:2.5.0'
-}
+implementation 'io.github.sakurajimamaii:VastTools:0.0.3'
+```
+
+### VastAdapter
+
+```gradle
+implementation 'io.github.sakurajimamaii:VastAdapter:0.0.2'
 ```
