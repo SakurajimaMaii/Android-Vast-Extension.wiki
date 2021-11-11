@@ -4,12 +4,12 @@
 
 ### 私有属性
 
-| Param Name | Param Class   |
-| :--------: | :------------ |
-| sRealSizes | Array<Point?> |
-| DefaultDevice | AspectRatioDevice <br> 默认Device,将屏幕长宽比大于**1.97**的设备定义为全面屏 |
-| defaultAspectRatioList | MutableList<AspectRatioDevice> <br> 默认设备屏幕长宽比信息类列表 |
-| AspectRatioDeviceList | MutableList<AspectRatioDevice> <br> 设备屏幕长宽比信息类列表 |
+|       Param Name       | Param Class                                                                  |
+| :--------------------: | :--------------------------------------------------------------------------- |
+|       sRealSizes       | Array<Point?>                                                                |
+|     DefaultDevice      | AspectRatioDevice <br> 默认Device,将屏幕长宽比大于**1.97**的设备定义为全面屏 |
+| defaultAspectRatioList | MutableList<AspectRatioDevice> <br> 默认设备屏幕长宽比信息类列表             |
+| AspectRatioDeviceList  | MutableList<AspectRatioDevice> <br> 设备屏幕长宽比信息类列表                 |
 
 ### 私有方法
 
@@ -22,18 +22,18 @@
 
 ### 公有方法
 
-| Returns | Method                                                                       |
-| :-----: | :--------------------------------------------------------------------------- |
-| Boolean | fun isAllScreenDeviceApi31(context: Context,deviceTag: String = DefaultDevice.tag) <br> Api 31 推荐使用             |
-| Boolean | fun isAllScreenDeviceApi30(context: Context,deviceTag: String = DefaultDevice.tag) <br> Api 30 推荐使用             |
-| Boolean | fun isAllScreenDeviceApi30Down(context: Context,deviceTag: String = DefaultDevice.tag) <br> Api 30 以下推荐使用     |
-|   Int   | fun getMobileScreenWidth(context: Context)                                   |
-|   Int   | fun getMobileScreenHeightApi31(context: Context) <br>Api 31 推荐使用         |
-|   Int   | fun getMobileScreenHeightApi30(context: Context) <br>Api 30 推荐使用         |
-|   Int   | fun getMobileScreenHeightApi30Down(context: Context) <br>Api 30 以下推荐使用 |
-|   Unit   | fun addDevice(vararg devices: AspectRatioDevice) <br> 添加设备屏幕的长宽比信息。 |
-|   Unit   | fun removeDevice(device: AspectRatioDevice) <br> 删除设备屏幕的长宽比信息。 |
-|   Unit   | fun resetDeviceList() <br> 重置AspectRatioDeviceList |
+| Returns | Method                                                                                                          |
+| :-----: | :-------------------------------------------------------------------------------------------------------------- |
+| Boolean | fun isAllScreenDeviceApi31(context: Context,deviceTag: String = DefaultDevice.tag) <br> Api 31 推荐使用         |
+| Boolean | fun isAllScreenDeviceApi30(context: Context,deviceTag: String = DefaultDevice.tag) <br> Api 30 推荐使用         |
+| Boolean | fun isAllScreenDeviceApi30Down(context: Context,deviceTag: String = DefaultDevice.tag) <br> Api 30 以下推荐使用 |
+|   Int   | fun getMobileScreenWidth(context: Context)                                                                      |
+|   Int   | fun getMobileScreenHeightApi31(context: Context) <br>Api 31 推荐使用                                            |
+|   Int   | fun getMobileScreenHeightApi30(context: Context) <br>Api 30 推荐使用                                            |
+|   Int   | fun getMobileScreenHeightApi30Down(context: Context) <br>Api 30 以下推荐使用                                    |
+|  Unit   | fun addDevice(vararg devices: AspectRatioDevice) <br> 添加设备屏幕的长宽比信息。                                |
+|  Unit   | fun removeDevice(device: AspectRatioDevice) <br> 删除设备屏幕的长宽比信息。                                     |
+|  Unit   | fun resetDeviceList() <br> 重置AspectRatioDeviceList                                                            |
 
 ## 公有方法
 

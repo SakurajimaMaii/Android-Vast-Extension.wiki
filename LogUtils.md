@@ -4,39 +4,39 @@
 
 ### 私有属性
 
-| Param Name | Param Class |
-| :-----: | :-----: |
-| logContent | LogContent? |
-| defaultByteLength | Int |
-| defaultMaxPrintTimes | Int |
+|      Param Name      | Param Class |
+| :------------------: | :---------: |
+|      logContent      | LogContent? |
+|  defaultByteLength   |     Int     |
+| defaultMaxPrintTimes |     Int     |
 
 ### 公有属性
 
-| Param Name | Param Class |
-| :-----: | :-----: |
-| logEnabled | Boolean |
-| maxPrintTimes | Int |
+|  Param Name   | Param Class |
+| :-----------: | :---------: |
+|  logEnabled   |   Boolean   |
+| maxPrintTimes |     Int     |
 
 ### 私有方法
 
-| Returns | Method |
-| :-----: | :----- |
-| Unit | fun logPrint(priority: Int,@Nullable key: String?,@Nullable content: String?,@Nullable clz: Class<*>?) |
-| Unit | fun print(priority: Int, tag: String, content: String) |
-| String? | fun cutStr(bytes: ByteArray?) |
+| Returns | Method                                                                                                 |
+| :-----: | :----------------------------------------------------------------------------------------------------- |
+|  Unit   | fun logPrint(priority: Int,@Nullable key: String?,@Nullable content: String?,@Nullable clz: Class<*>?) |
+|  Unit   | fun print(priority: Int, tag: String, content: String)                                                 |
+| String? | fun cutStr(bytes: ByteArray?)                                                                          |
 
 
 ### 公有方法
 
-| Returns | Method |
-| :-----: | :----- |
-| Unit | fun i(@Nullable clz: Class<*>?, @Nullable key: String?, @Nullable content: String?) |
-| Unit | fun v(@Nullable clz: Class<*>?, @Nullable key: String?, @Nullable content: String?) |
-| Unit | fun w(@Nullable clz: Class<*>?, @Nullable key: String?, @Nullable content: String?) |
-| Unit | fun e(@Nullable clz: Class<*>?, @Nullable key: String?, @Nullable content: String?) |
-| Unit | fun d(@Nullable clz: Class<*>?, @Nullable key: String?, @Nullable content: String?) |
-| Unit | fun setLogEnabled(logEnabled: Boolean) |
-| Unit | fun setLogContentFormat(logContent: LogContent) |
+| Returns | Method                                                                              |
+| :-----: | :---------------------------------------------------------------------------------- |
+|  Unit   | fun i(@Nullable clz: Class<*>?, @Nullable key: String?, @Nullable content: String?) |
+|  Unit   | fun v(@Nullable clz: Class<*>?, @Nullable key: String?, @Nullable content: String?) |
+|  Unit   | fun w(@Nullable clz: Class<*>?, @Nullable key: String?, @Nullable content: String?) |
+|  Unit   | fun e(@Nullable clz: Class<*>?, @Nullable key: String?, @Nullable content: String?) |
+|  Unit   | fun d(@Nullable clz: Class<*>?, @Nullable key: String?, @Nullable content: String?) |
+|  Unit   | fun setLogEnabled(logEnabled: Boolean)                                              |
+|  Unit   | fun setLogContentFormat(logContent: LogContent)                                     |
 
 ## 私有属性
 
