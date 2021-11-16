@@ -8,6 +8,10 @@
 implementation 'io.github.sakurajimamaii:VastNetStateLayout:0.0.1'
 ```
 
+#### 版本 0.0.2
+
+将Retry接口独立出来，优化了 `VastNetStateLayout` 的 `mNetErrorView` 和 `mNetLoadingView` 获取的问题
+
 #### 版本 0.0.1
 
 2021年11月5号
